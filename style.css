@@ -1,0 +1,56 @@
+body{
+    background-image:url(./https://www.infoescola.com/wp-content/uploads/2019/09/porquinho-da-india-1002260032.jpg)
+    font-family: sans-serif;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2{
+    color: #333;
+}
+
+textarea{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-sizing: border-box;
+    resize: vertical;
+}
+
+button {
+    width: 250px;
+    height: 50px;
+    padding: 10xp 18xp;
+    background-color: #bb00ff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover{
+    background-color: aquamarine;
+}
+
+#output {
+    margin-top: 25px;
+    padding: 15px;
+    background-color: aqua;
+    border-left: 10xp solid aquamarine;
+    white-space: pre-wrap;
+}
+
+.loading {
+    color: rgb(243, 102, 231);
+}
+
+.error {
+    color: darkred;
+}
